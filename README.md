@@ -15,6 +15,16 @@ Count objects from one photo instead of counting by hand. Spread coins, seeds, p
 - Downloads the numbered result photo or a CSV file with one row per object
 - Includes a sample tray photo so anyone can try it in one click
 
+## Interface
+
+- Light warm theme with a dark mode toggle
+- Hero panel showing how numbered markers look on a tray
+- Live stat cards for counts done, items counted plus average per count
+- Animated total with a frame-coverage ring
+- Size breakdown bars for Small, Medium plus Large objects
+- Recent counts with total badges
+- Matching numbered-dots favicon
+
 ## How it works
 
 1. The photo is resized if needed, converted to grayscale and blurred to calm noise
@@ -63,6 +73,7 @@ Open http://127.0.0.1:5000 in your browser.
 app.py                  Flask app with the count, demo and export routes
 counter_engine.py       Thresholding, watershed splitting, measuring, annotation
 templates/index.html    The full single-page interface
+static/favicon.svg      Numbered-dots favicon
 tests/test_counter.py   Local checks with synthetic photos of known counts
 requirements.txt        Python dependencies
 data/                   SQLite count history (created on first run)
